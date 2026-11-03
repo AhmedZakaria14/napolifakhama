@@ -1,3 +1,18 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Send explicit index.html and slashless requests for these pages directly
+# to their canonical URLs. THE_REQUEST prevents DirectoryIndex redirect loops.
+RewriteCond %{HTTP_HOST} ^(www\.)?napoliovenriyadh\.com$ [NC]
+RewriteCond %{THE_REQUEST} \s/+(blog|contact)(/index\.html)?[?\s] [NC]
+RewriteRule ^(blog|contact)(/index\.html)?$ https://www.napoliovenriyadh.com/$1/ [R=301,L,NE]
+
+# Canonical metadata and the sitemap use www; serve a single public hostname.
+# Keep the path and query string when redirecting the non-www hostname.
+RewriteCond %{HTTP_HOST} ^napoliovenriyadh\.com$ [NC]
+RewriteRule ^ https://www.napoliovenriyadh.com%{REQUEST_URI} [R=301,L,NE]
+</IfModule>
+
 <IfModule mod_headers.c>
 Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains"
 </IfModule>
