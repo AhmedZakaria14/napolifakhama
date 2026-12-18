@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.napoliovenriyadh.com/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.napoliovenriyadh.com/</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/fakhama-pizza-oven-hero.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/mosaic-commercial-pizza-oven.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/black-white-restaurant-oven.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/villa-brick-oven.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/traditional-brick-fireplace.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/brick-indoor-pizza-oven.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/garden-brick-oven.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/outdoor-brick-oven.webp</image:loc></image:image>
+<image:image><image:loc>https://www.napoliovenriyadh.com/assets/images/custom-brick-oven.webp</image:loc></image:image></url>
   <url><loc>https://www.napoliovenriyadh.com/products/</loc><lastmod>2026-09-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://www.napoliovenriyadh.com/why-al-fakhama/</loc><lastmod>2026-09-19</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.napoliovenriyadh.com/about/</loc><lastmod>2026-09-19</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
